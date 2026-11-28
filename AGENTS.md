@@ -1,6 +1,6 @@
 # Coding-agent instructions — Lexipedia
 
-**Start here:** [Projektübergabe / handoff](docs/HANDOFF.md) and [README](README.md). Treat the current GitHub `main` branch, not old chats, as source of truth.
+**Start here:** [Projektübergabe / handoff](docs/HANDOFF.md), [100 historische Pedantle-Rätsel](docs/REFERENCE_PUZZLES.md) and [README](README.md). Treat the current GitHub `main` branch, not old chats, as source of truth.
 
 ## Product contract
 
