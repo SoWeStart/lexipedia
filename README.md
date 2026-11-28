@@ -2,6 +2,10 @@
 
 A free, mobile-friendly, Wikipedia article word-discovery game with unlimited rounds. **Not affiliated with Pedantle, Cemantle or Wikimedia.**
 
+## Weiterarbeiten / Continue development
+
+For future ChatGPT or coding-agent sessions, read **[Projektübergabe / handoff](docs/HANDOFF.md)**, **[AGENTS.md](AGENTS.md)** and the owner's **[100 historical Pedantle example topics](docs/REFERENCE_PUZZLES.md)**. The live game URL is **https://sowestart.github.io/lexipedia/**. The repository and this documentation, not chat memory, are the source of truth.
+
 ## Features
 
 - No sign-up, no subscriptions, no daily puzzle limit
